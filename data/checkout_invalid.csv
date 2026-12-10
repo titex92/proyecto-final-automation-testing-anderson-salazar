@@ -1,0 +1,4 @@
+id,first_name,last_name,postal_code,expected_error
+sin_nombre,,Salazar,1425,First Name is required
+sin_apellido,Anderson,,1425,Last Name is required
+sin_codigo_postal,Anderson,Salazar,,Postal Code is required
